@@ -6,23 +6,7 @@ In different real-world networks, an edge weight may represent social closeness,
 
 ---
 
-## Authors
 
-```latex
-\author{
-\IEEEauthorblockN{Jiyun Huang, Ruiying Zhang, TianJiao Li}
-\IEEEauthorblockA{School of Artificial Intelligence, Sun Yat-sen University\\
-\{huangjy585, litj9\}@mail2.sysu.edu.cn, zhangruiying2333@gmail.com}
-}
-```
-
-| Author        | Affiliation                                               | Email                                                               |
-| ------------- | --------------------------------------------------------- | ------------------------------------------------------------------- |
-| Jiyun Huang   | School of Artificial Intelligence, Sun Yat-sen University | [huangjy585@mail2.sysu.edu.cn](mailto:huangjy585@mail2.sysu.edu.cn) |
-| Ruiying Zhang | School of Artificial Intelligence, Sun Yat-sen University | [zhangruiying2333@gmail.com](mailto:zhangruiying2333@gmail.com)     |
-| TianJiao Li   | School of Artificial Intelligence, Sun Yat-sen University | [litj9@mail2.sysu.edu.cn](mailto:litj9@mail2.sysu.edu.cn)           |
-
----
 
 ## Project Structure
 
